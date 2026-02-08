@@ -1,0 +1,10 @@
+[package]
+name = "my_engine_launcher"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+winit = "0.29"
+ash = "0.41"
+nalgebra = "0.32"
+vk-mem = "0.5"
